@@ -1,0 +1,9 @@
+STUDENT RECORD AND ACADEMIC MANAGEMENT SYSTEM
+Unit: Computational Thinking and Basic Programming – Unit 1
+Student: AVILIGONDA BHAVYA SREE
+PRN: 2126UMLF1260
+Program: B.Tech – AI & ML
+Year: First Year
+Division: B
+University: Sanjivani University
+Academic Year: 2026–2027

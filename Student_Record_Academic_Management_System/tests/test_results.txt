@@ -1,0 +1,16 @@
+Testing and Debugging Report (as listed in the assignment)
+
+1. Python syntax / compile check – program compiles without syntax error – PASS
+2. Marks 80,75,90,85,70 – Average = 80.00 – PASS
+3. Average 90 – Grade A+ – PASS
+4. Average 80 – Grade A – PASS
+5. Average 70 – Grade B+ – PASS
+6. Average 60 – Grade B – PASS
+7. Average 50 – Grade C – PASS
+8. Average 40 – Grade D – PASS
+9. Average 39.99 – Grade F – PASS
+10. Mark outside 0–100 – error and retry – PASS
+11. Attendance outside 0–100 – error and retry – PASS
+12. Duplicate roll number – rejected – PASS
+13. Invalid numeric input – handled without crash – PASS
+14. Invalid menu choice – invalid-choice message – PASS
